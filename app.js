@@ -76,7 +76,7 @@ for(btn of allBtns){
     btn.addEventListener("click",btnPress)
 };
 function reset(){
-    
+    score=0;
     started=false;
     gameSeq=[];
     userSeq=[];
